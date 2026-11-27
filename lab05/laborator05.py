@@ -32,7 +32,17 @@ def main():
     i = next(i for i, film in enumerate(filme) if film["id"] == "862")
     rand = scoruri.getrow(i).toarray().ravel()
     rand[i] = -1
-    j = int(rand.argmax())
+    top = (-rand).argsort(kind="stable")[:5]
+    linii = [
+        f"Cele mai apropiate 5 filme de {filme[i]['title']}",
+        f"Similaritate cosinus între rezumate, calculată cu TF-IDF pe {len(filme)} filme.",
+        "",
+    ]
+    for loc, j in enumerate(top, start=1):
+        scor = f"{rand[j]:.6f}".replace(".", ",")
+        linii.append(f"{loc}. {filme[j]['title']} — {scor}")
+    (FOLDER / "rezultate.txt").write_text("\n".join(linii) + "\n", encoding="utf-8")
+    j = top[0]
     print(f"{filme[i]['title']} -> {filme[j]['title']}: {rand[j]:.6f}")
 
 

@@ -1,0 +1,8 @@
+Cele mai apropiate 5 filme de Toy Story
+Similaritate cosinus între rezumate, calculată cu TF-IDF pe 4803 filme.
+
+1. Toy Story 3 — 0,513972
+2. Toy Story 2 — 0,441998
+3. The 40 Year Old Virgin — 0,290867
+4. For Your Consideration — 0,148842
+5. Man on the Moon — 0,141422

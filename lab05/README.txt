@@ -37,7 +37,8 @@ Din rădăcina repository-ului clonat local, rulați:
     cd lab05
     python3 -m pip install scikit-learn scipy
     python3 laborator05.py
-Scriptul regenerează matricea și indexul și afișează recomandarea.
+Scriptul regenerează matricea, indexul și fișierul rezultate.txt, care conține
+primele cinci recomandări pentru Toy Story, în ordinea descrescătoare a scorului.
 
 Pentru a citi direct scorul din matricea livrată, rulați în Python:
     from scipy.sparse import load_npz
