@@ -1,3 +1,6 @@
+
+
+[Verifică vizualizările lui demo_user în Recombee Admin](https://admin.recombee.com/databases/univ-poli-dev/users?entityInteractions=true&selectedEntityId=demo_user). Linkul se deschide din contul de profesor care are acces la baza de dezvoltare.
 # Laboratorul 6 · Recomandări de filme
 
 
